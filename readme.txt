@@ -30,7 +30,7 @@ The plugin is regularly updated following major WordPress version updates. Filte
 - **Some Block Editor Settings:** Drop Cap, Text-indent, Heading 1, Heading 5, Heading 6, font sizing by pixel, open links in new tabs (mostly hidden), duotone, text styles like line-height and letter spacing, inline formats including Highlight and Inline Image, etc.
 - **Default color, gradient, and duotone settings** (Custom theme palettes/settings are never hidden)
 - **"Upload" and "Insert from URL" image options** to encourage use of Media Library
-- **Hhighlight contrast error notice**
+- **Highlight contrast error notice**
 - **Core Block Patterns (WP 5.5+)**
 - **Block Directory (WP 5.5+)**
 - **Infrequently Used Jetpack Blocks** - See [FAQ for full list of hidden blocks](https://wordpress.org/plugins/mrw-web-design-simple-tinymce/#faq).
