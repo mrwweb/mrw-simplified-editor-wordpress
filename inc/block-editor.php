@@ -481,6 +481,7 @@ function hidden_block_editor_settings() {
 		'text-decoration',
 		'text-indent',
 		'text-orientation',
+		'text-shadow',
 		'text-transform',
 	);
 
@@ -617,7 +618,7 @@ function block_editor_settings( $editor_settings ) {
 		$editor_settings['__experimentalFeatures']['blocks']['core/pullquote']['border'] = array();
 	}
 
-	/* Shadow */
+	/* Box Shadow */
 	if ( in_array( 'shadow', $hidden_settings, true ) ) {
 		$editor_settings['__experimentalFeatures']['shadow']['defaultPresets'] = false;
 	}
@@ -630,6 +631,11 @@ function block_editor_settings( $editor_settings ) {
 	/* Text Orientation */
 	if ( in_array( 'text-orientation', $hidden_settings, true ) ) {
 		$editor_settings['__experimentalFeatures']['typography']['writingMode'] = false;
+	}
+
+	/* Text Shadow */
+	if ( in_array( 'text-shadow', $hidden_settings, true ) ) {
+		$editor_settings['__experimentalFeatures']['typography']['textShadow'] = false;
 	}
 
 	/* Text Transform */
