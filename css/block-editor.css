@@ -123,3 +123,21 @@
 .block-editor-color-gradient-control + .block-editor-color-gradient-control {
 	margin-bottom: 0;
 }
+
+/* WordPress 7.2 new contrast style */
+.block-editor-panel-color-gradient-settings__contrast-warning {
+	animation: pulse-error 2s infinite alternate;
+	
+	@media (prefers-reduced-motion: reduce) {
+		animation: none;
+		filter: drop-shadow(0px 0px 3px var(--wpds-color-background-interactive-error-strong));
+	}
+}
+@keyframes pulse-error {
+	0% {
+		filter: drop-shadow(0px 0px 0px var(--wpds-color-background-interactive-error-strong));
+	}
+	100% {
+		filter: drop-shadow(0 0 3px var(--wpds-color-background-interactive-error-strong));
+	}
+}
