@@ -6,6 +6,8 @@ namespace MRW\SimplifiedEditor;
 
 use Jetpack_Gutenberg;
 
+defined( 'ABSPATH' ) || exit;
+
 add_action( 'after_setup_theme', __NAMESPACE__ . '\block_editor_theme_support', 11 );
 /**
  * Make modifications to editor that can be made using default add_theme_support() calls
@@ -147,10 +149,12 @@ function hidden_blocks() {
 			'core/latest-posts',
 			'core/math',
 			'core/nextpage',
+			'core/playlist',
 			'core/preformatted',
 			'core/shortcode',
 			'core/spacer',
 			'core/table',
+			'core/tabs',
 			'core/verse',
 			'core/video',
 			'videopress/video', // jetpack

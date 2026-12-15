@@ -14,5 +14,7 @@
 
 DEFINE( 'MRW_SIMPLIFIED_EDITOR_VERSION', '2.15.2' );
 
+defined( 'ABSPATH' ) || exit;
+
 require_once 'inc/classic-editor.php';
 require_once 'inc/block-editor.php';

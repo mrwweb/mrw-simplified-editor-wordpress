@@ -4,6 +4,8 @@
  */
 namespace MRW\SimplifiedEditor;
 
+defined( 'ABSPATH' ) || exit;
+
 add_filter( 'mce_buttons', __NAMESPACE__ . '\mce_buttons_1', 0 );
 /**
  * Remove formatting buttons that cause more trouble than they're worth.
