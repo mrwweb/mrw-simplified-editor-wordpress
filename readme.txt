@@ -3,8 +3,8 @@ Contributors: mrwweb
 Tags: Block Editor, Blocks, Gutenberg, Editor Styles, Editor
 Requires at least: 6.5
 Requires PHP: 5.6.20
-Tested up to: 7.0
-Stable tag: 2.15.2
+Tested up to: 7.2
+Stable tag: 2.16.0
 Donate link: https://www.paypal.me/rootwiley
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -26,13 +26,14 @@ This plugin greatly simplifies the block editor by **hiding** a significant numb
 The plugin is regularly updated following major WordPress version updates. Filters are provided for developers to adjust what is hidden (including making it easier to hide additional blocks).
 
 - **Infrequently Used Core Blocks** such as Verse, Table, Audio, Video, etc., and all Query- and Site-related blocks when using the Post editor. See FAQ for [full list of hidden blocks](https://wordpress.org/plugins/mrw-web-design-simple-tinymce/#faq).
-- **All Core Block Styles and the "Default style" feature**
+- **All Core Block Styles**
 - **Some Block Editor Settings:** Drop Cap, Text-indent, Heading 1, Heading 5, Heading 6, font sizing by pixel, open links in new tabs (mostly hidden), duotone, text styles like line-height and letter spacing, inline formats including Highlight and Inline Image, etc.
 - **Default color, gradient, and duotone settings** (Custom theme palettes/settings are never hidden)
+- **"Upload" and "Insert from URL" image options** to encourage use of Media Library
+- **Hhighlight contrast error notice**
 - **Core Block Patterns (WP 5.5+)**
 - **Block Directory (WP 5.5+)**
 - **Infrequently Used Jetpack Blocks** - See [FAQ for full list of hidden blocks](https://wordpress.org/plugins/mrw-web-design-simple-tinymce/#faq).
-- **"Upload" and "Insert from URL" image options** to encourage use of Media Library
 
 The plugin also improves the editor by:
 
@@ -52,7 +53,7 @@ Due to frequent changes to the block editor, features are only guaranteed for th
 
 **Hidden Core Blocks:**
 
-- **Text & Media Blocks:** Accordion, Audio, Classic/Freeform, Code, Details, Icon, Footnotes, Next Page, Preformatted, Shortcode, Spacer, Table, Verse, Video
+- **Text & Media Blocks:** Accordion, Audio, Classic/Freeform, Code, Details, Icon, Footnotes, Next Page, Playlist, Preformatted, Shortcode, Spacer, Table, Tabs, Verse, Video
 - **Widget Blocks:** Archives, Calendar, Categories, Latest Comments, RSS, Search, Tag Cloud
 - **Query-Related Blocks**: Query, Archive Title (Query Title), Post Title, Post Content, Post Author, Post Date, Post Excerpt, Post Featured Image, Post Tags & Categories (Post Terms), Term Description
 Page List
@@ -79,6 +80,15 @@ Visit the GitHub wiki for [examples of filters](https://github.com/mrwweb/mrw-si
 1. The Block Editor simplified, here with no colors or drop caps for the Paragraph block.
 
 == Changelog ==
+= 2.16.0 (December 15, 2026) =
+
+- WordPress 7.1 and 7.2 update (sorry for the delay!)
+- Hide new `core/playlist` and `core/tabs` blocks
+- Hide new text shadow design tools by default (use `text-shadow` to unhide with `mrw_hidden_settings` filter)
+- Hide the "Shuffle style" button in the block toolbar when selecting a pattern (English sites only, due to fragile CSS selector)
+- Add gently pulsing warning error for contrast problems now that the error message has been removed from default view (respects `prefers-reduced-motion`)
+- Security hardening: Prevent direct access to PHP files
+
 = 2.15.2 (June 25, 2026) =
 
 * Fix fatal error related to textIndent setting on some sites

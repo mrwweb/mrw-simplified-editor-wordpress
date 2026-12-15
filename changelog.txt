@@ -1,3 +1,12 @@
+= 2.16.0 (December 15, 2026) =
+
+- WordPress 7.1 and 7.2 update (sorry for the delay!)
+- Hide new `core/playlist` and `core/tabs` blocks
+- Hide new text shadow design tools by default (use `text-shadow` to unhide with `mrw_hidden_settings` filter)
+- Hide the "Shuffle style" button in the block toolbar when selecting a pattern (English sites only, due to fragile CSS selector)
+- Add gently pulsing warning error for contrast problems now that the error message has been removed from default view (respects `prefers-reduced-motion`)
+- Security hardening: Prevent direct access to PHP files
+
 = 2.15.2 (June 25, 2026) =
 
 * Fix fatal error related to textIndent setting on some sites
