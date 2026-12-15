@@ -100,6 +100,7 @@
 /*==============================================
 =            Color Contrast Warning            =
 ==============================================*/
+/* WP 7.1 and earlier */
 .color-block-support-panel__inner-wrapper.color-block-support-panel__inner-wrapper.color-block-support-panel__inner-wrapper {
 	display: flex;
 	flex-direction: column;
@@ -140,4 +141,13 @@
 	100% {
 		filter: drop-shadow(0 0 3px var(--wpds-color-background-interactive-error-strong));
 	}
+}
+
+
+/*==============================================
+=            Hide shuffle styles button        =
+==============================================*/
+/* I know this is fragile and not great. Will switch to JS removal some day. */
+.components-toolbar-group:has([aria-label="Shuffle styles"]) {
+	display: none;
 }
