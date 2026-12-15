@@ -6,6 +6,8 @@ namespace MRW\SimplifiedEditor;
 
 use Jetpack_Gutenberg;
 
+defined( 'ABSPATH' ) || exit;
+
 add_action( 'after_setup_theme', __NAMESPACE__ . '\block_editor_theme_support', 11 );
 /**
  * Make modifications to editor that can be made using default add_theme_support() calls
@@ -147,10 +149,12 @@ function hidden_blocks() {
 			'core/latest-posts',
 			'core/math',
 			'core/nextpage',
+			'core/playlist',
 			'core/preformatted',
 			'core/shortcode',
 			'core/spacer',
 			'core/table',
+			'core/tabs',
 			'core/verse',
 			'core/video',
 			'videopress/video', // jetpack
@@ -477,6 +481,7 @@ function hidden_block_editor_settings() {
 		'text-decoration',
 		'text-indent',
 		'text-orientation',
+		'text-shadow',
 		'text-transform',
 	);
 
@@ -613,7 +618,7 @@ function block_editor_settings( $editor_settings ) {
 		$editor_settings['__experimentalFeatures']['blocks']['core/pullquote']['border'] = array();
 	}
 
-	/* Shadow */
+	/* Box Shadow */
 	if ( in_array( 'shadow', $hidden_settings, true ) ) {
 		$editor_settings['__experimentalFeatures']['shadow']['defaultPresets'] = false;
 	}
@@ -626,6 +631,11 @@ function block_editor_settings( $editor_settings ) {
 	/* Text Orientation */
 	if ( in_array( 'text-orientation', $hidden_settings, true ) ) {
 		$editor_settings['__experimentalFeatures']['typography']['writingMode'] = false;
+	}
+
+	/* Text Shadow */
+	if ( in_array( 'text-shadow', $hidden_settings, true ) ) {
+		$editor_settings['__experimentalFeatures']['typography']['textShadow'] = false;
 	}
 
 	/* Text Transform */
